@@ -28,6 +28,7 @@ void MapInit()
 	INS2_MAKAROV::Register();
 }
 ```
+**Note**: if your map script already has a `MapInit()` function, simply add the registers in the existing function along with other function calls you may have.
 
 Now that the weapons are being registered, go to your map's **.cfg** file and call the map script you just made: _`map_script ins2/mymapname_register`_.  
 You can go ahead, start the map and give the weapons to yourself.  
