@@ -3,6 +3,7 @@ If you want to use only certain weapons for a map you plan to release publicly y
 # Creating the file
 Start by creating a register file for your map (in **.as** format) inside this folder: **`scripts/maps/ins2/`**.  
 For example: `mymapname_register.as`
+This file will be used in your map's **.cfg** file.
 
 # Adding the weapons
 
