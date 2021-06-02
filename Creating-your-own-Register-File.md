@@ -120,6 +120,7 @@ sprites/ins2/hdg/weapon_ins2makarov.txt
 Don't forget that the server running your map script will also need the **.as** files you're using, in all cases you'll need your Register File, the Weapon you're using (including its projectile script if its using one) and the **base.as** script (which is a requirement for every single weapon on this project).
 
 # Modifying weapon values and paths
+You don't need to modify the weapon scripts themselves to customize some information that the weapon uses.
 Each weapon script allows you to modify certain values such as: 
 * Model Path
 * Shoot/Empty Sound Path
