@@ -31,8 +31,8 @@ void MapInit()
 **Note**: if your map script already has a `MapInit` function, simply add the registers in the existing function along with other function calls you may have, making sure you've already included the weapon scripts in the script header.
 
 Now that the weapons are being registered, go to your map's **.cfg** file and call the map script you just made: _`map_script ins2/mymapname_register`_.  
-You can go ahead, start the map and give the weapons to yourself.  
-Additionally you can use our newly provided **.fgd** file to place the entities you're registering on the level you're creating.
+You can go ahead, start the map and give the weapons to yourself, or add them to your map's **.cfg** file.  
+Additionally you can use our newly provided **.fgd** file to place the entities you're registering on the level you're creating. The custom weapons can also be provided by `game_player_equip`, or `weaponbox` (untested) entities.
 
 # Files to send to the player
 
