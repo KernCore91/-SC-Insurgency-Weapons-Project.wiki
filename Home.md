@@ -1,1 +1,4 @@
-Welcome to the -SC-Insurgency-Weapons-Project wiki!
+Welcome to the Sven Co-op Insurgency Weapons Project wiki!
+
+Pages that can help you:
+* [Creating your own Register File](Creating-your-own-Register-File)
