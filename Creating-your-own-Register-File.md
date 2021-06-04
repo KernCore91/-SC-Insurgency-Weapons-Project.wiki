@@ -148,4 +148,6 @@ void MapInit()
 	INS2_MAKAROV::Register();
 }
 ```
+**Note**: Modifications done to the weapon ***must*** be done before registering the weapon.
+
 In this case we moved the Makarov over to Slot 2, which is the SMGs slot, and now it is occupying the first position available, and the AKM was moved over to Slot 4, which is the Explosives slot, and it is also occupying the first position available.
