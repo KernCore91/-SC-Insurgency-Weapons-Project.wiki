@@ -33,7 +33,5 @@
 | ins2_303brit            | weapon_ins2lewis, weapon_ins2enfield             |
 | ins2_7.62x63mm            | weapon_ins2garand             |
 | ins2_7.62x54mm            | weapon_ins2pkm, weapon_ins2svt40, weapon_ins2dragunov, weapon_ins2mosin              |
-
 | ins2_12x70buckball            | weapon_ins2coach             |
 | ins2_12x70buckshot            | weapon_ins2ithaca, weapon_ins2m1014, weapon_ins2m590, weapon_ins2saiga12             |
-| ins2_7.62x33mm            | weapon_ins2m1a1para             |
