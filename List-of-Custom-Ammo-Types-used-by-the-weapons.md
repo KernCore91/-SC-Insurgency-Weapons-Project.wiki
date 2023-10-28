@@ -3,6 +3,7 @@
 | ins2_9x19mm            | weapon_ins2beretta, weapon_ins2glock17, weapon_ins2vp70, weapon_ins2l2a3, weapon_ins2mp18, weapon_ins2mp40, weapon_ins2mp5k, weapon_ins2mp5sd               |
 | ins2_45acp            | weapon_ins2m1911, weapon_ins2usp, weapon_ins2greasegun, weapon_ins2m1928, weapon_ins2ump45             |
 | ins2_50ae            | weapon_ins2deagle             |
+| ins2_7.63x25mm            | weapon_ins2c96carb, weapon_ins2c96             |
 | ins2_44magnum            | weapon_ins2m29             |
 | ins2_357magnum            | weapon_ins2python             |
 | ins2_455brit            | weapon_ins2webley             |
