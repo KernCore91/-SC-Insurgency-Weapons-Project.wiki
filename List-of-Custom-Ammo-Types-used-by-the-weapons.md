@@ -1,3 +1,6 @@
+# Custom Ammo Types
+The project makes use of a lot of custom ammo types, all of which can be disabled by using `INS2BASE::ShouldUseCustomAmmo = false;` in MapInit(). The variable can be found [here](https://github.com/KernCore91/-SC-Insurgency-Weapons-Project/blob/master/scripts/maps/ins2/base.as#L7).
+
 | Custom Ammo Type | Weapons using it |
 |-------------------|--------------------|
 | ins2_9x19mm        | weapon_ins2beretta, weapon_ins2glock17, weapon_ins2vp70, weapon_ins2l2a3, weapon_ins2mp18, weapon_ins2mp40, weapon_ins2mp5k, weapon_ins2mp5sd |
