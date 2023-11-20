@@ -1,5 +1,6 @@
 # Custom Ammo Types
-The project makes use of a lot of custom ammo types, all of which can be disabled by using `INS2BASE::ShouldUseCustomAmmo = false;` in `MapInit()` before registering the weapons (This makes all custom weapons in the addon use default ammo types provided by Sven Co-op). The variable can be found [here](https://github.com/KernCore91/-SC-Insurgency-Weapons-Project/blob/master/scripts/maps/ins2/base.as#L7).
+The project makes use of a lot of custom ammo types, all of which can be disabled by using `INS2BASE::ShouldUseCustomAmmo = false;` in `MapInit()` before registering the weapons (This makes all custom weapons in the addon use default ammo types provided by Sven Co-op).  
+The variable can be found [here](https://github.com/KernCore91/-SC-Insurgency-Weapons-Project/blob/master/scripts/maps/ins2/base.as#L7).
 
 | Custom Ammo Type | Weapons using it |
 |-------------------|--------------------|
